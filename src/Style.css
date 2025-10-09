@@ -1,0 +1,87 @@
+
+     .banner{
+      
+        background: linear-gradient(rgba(1,1,1,.7),rgba(1,1,1,.7)),url(../public/images/pic3.avif);
+        height:90vh;
+        width:100%;
+        display: flex;
+      background-size: cover;
+        position: relative;
+
+    }
+
+    .mid{
+      position: absolute;
+      margin-top: 200px;
+
+    }
+
+    .txt1{
+      font-size: 3.5rem;
+      font-weight: bold;
+      letter-spacing: 1pt;
+    
+     
+    }
+
+    .txt2{
+      font-size: 20px;
+      font-weight: bold;
+      letter-spacing: 3pt;
+      text-transform: capitalize;
+    }
+
+    .btn{
+      background: blue;
+      color: white;
+      border-radius: 40px;
+      padding: 9px 30px;
+      margin-left: 320px;
+      margin-top: 50px;
+
+    }
+
+    
+
+    .heading{
+
+      font-size: 3rem;
+      text-transform: uppercase;
+      font-weight: bold;
+
+    }
+
+    .card-body img{
+      height:300px;
+      object-fit: cover;
+    }
+
+    .mt{
+      font-size: 3rem;
+      font-family: calibri;
+      font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .blance{
+      height: 90vh;
+      width: 100%;
+      object-fit: cover;
+      margin-bottom: 200px;
+    }
+
+    .mtr{
+      margin-top: 30px;
+    }
+
+    .carousel-caption{
+    bottom: 100px;
+    padding: 10px;
+    border-radius: 5 px;
+    }
+
+     .blances{
+        height: 600px;
+        object-fit: cover;
+     }
