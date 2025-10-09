@@ -10,7 +10,7 @@ Fully responsive design
 - ⚛️ Built with React and modern CSS
 - 
 ## 🛠️ Tech Stack
--React.js
--bootstrap
--CSS
--javaScript
+- React.js
+- bootstrap
+- CSS
+- javaScript
